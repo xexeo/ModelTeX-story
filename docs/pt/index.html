@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>modeltex-story — Grafos de Narrativa Interativa em LaTeX e TikZ</title>
+  <meta name="description" content="Grafos de narrativa interativa e histórias ramificadas (passagens Twine, escolhas, condições, variáveis, hubs e finais) em LaTeX e TikZ sobre modeltex-base (OMG DD 1.1).">
+  <meta name="author" content="Geraldo Xexéo">
+  <link rel="alternate" hreflang="en" href="https://xexeo.github.io/ModelTeX-story/">
+  <link rel="alternate" hreflang="pt-BR" href="https://xexeo.github.io/ModelTeX-story/pt/">
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap nav">
+      <a class="nav-brand" href="./">
+        <img src="../favicon.svg" alt="Ícone modeltex-story">
+        <span>ModelTeX<span class="suffix">-story</span></span>
+      </a>
+      <nav class="nav-links">
+        <a href="#overview">Visão Geral</a>
+        <a href="#quickref">Referência Rápida</a>
+        <a href="https://github.com/xexeo/ModelTeX-story">GitHub</a>
+        <a class="nav-hub" href="https://xexeo.github.io/ModelTeX/pt/">ModelTeX</a>
+        <span class="lang-switch" aria-label="Idioma">
+          <a href="../"><span class="flag flag-us"></span>EN</a>
+          <a href="./" aria-current="page"><span class="flag flag-br"></span>PT-BR</a>
+        </span>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="wrap">
+        <div class="hero-logo-wrap"><img class="hero-logo" src="../logo.svg" alt="Logo modeltex-story"></div>
+        <div class="badges">
+          <span class="badge">Em desenvolvimento · v0.1.0-dev</span>
+          <span class="badge">OMG DD 1.1 · modeltex-base</span>
+          <span class="badge">Twine · Narrativa Ramificada</span>
+          <span class="badge">pdfLaTeX e LuaLaTeX</span>
+        </div>
+        <h1>Grafos de narrativa interativa e histórias ramificadas em LaTeX e TikZ</h1>
+        <p class="lead">Modele histórias ramificadas, grafos de passagens Twine, gargalos narrativos, condições de estado e finais em LaTeX e TikZ sobre <code>modeltex-base</code> (OMG Diagram Definition 1.1), com saída monocromática para publicações acadêmicas.</p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="https://github.com/xexeo/ModelTeX-story">GitHub</a>
+          <a class="btn btn-secondary" href="#overview">Manual (em breve)</a>
+          <a class="btn btn-secondary" href="#quickref">Referência rápida</a>
+          <a class="btn btn-secondary" href="https://xexeo.github.io/ModelTeX/pt/">ModelTeX</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="alt" id="overview">
+      <div class="wrap">
+        <h2 class="sec-title">Arquitetura e Escopo Planejados</h2>
+        <p class="sec-sub">Em implementação ativa segundo o padrão de programação literária da família ModelTeX (<code>modeltex-story.dtx</code>).</p>
+        <div class="cards-3">
+          <article class="card">
+            <span class="pill-tag">Nós Narrativos</span>
+            <h3>Passagens, Hubs, Escolhas e Finais</h3>
+            <p>Passagens iniciais, cenas narrativas, nós centrais (hubs), pontos de escolha, atualizações de estado/variáveis, guardas condicionais e finais distintos.</p>
+          </article>
+          <article class="card">
+            <span class="pill-tag">Estruturas Narrativas</span>
+            <h3>Branch &amp; Bottleneck, Gauntlet, Time Cave</h3>
+            <p>Represente topologias clássicas de ficção interativa (Ashwell, Ryan, Twine) com ligações rotuladas, transições condicionais e arcos de retorno.</p>
+          </article>
+          <article class="card">
+            <span class="pill-tag">OMG DD 1.1</span>
+            <h3>Modo Monocromático e Verificação</h3>
+            <p>Construído sobre <code>modeltex-base</code> com personalização local/global, modo estritamente preto e branco <code>[monochrome]</code> e testes em pdfLaTeX e LuaLaTeX.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="quickref">
+      <div class="wrap">
+        <h2 class="sec-title">Referência Rápida (API Planejada)</h2>
+        <p class="sec-sub">Ambiente: <code>\begin{storydiagram}[opções] ... \end{storydiagram}</code>. A referência completa de comandos e os exemplos compilados serão publicados na <code>v0.1.0</code>.</p>
+      </div>
+    </section>
+  </main>
+
+  <script src="https://xexeo.github.io/assets/header.js" defer></script>
+  <script src="https://xexeo.github.io/ModelTeX/assets/modeltex-chrome.js" defer></script>
+  <script src="https://xexeo.github.io/assets/footer.js" defer></script>
+</body>
+</html>
